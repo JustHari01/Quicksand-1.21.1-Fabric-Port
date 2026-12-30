@@ -1,0 +1,3 @@
+Quicksand by Shnupbups, licensed under LGPL-3.0-only.
+https://github.com/Shnupbups/quicksand/tree/672040526a038a40422d4e63e680c00e52be9ccf
+Modified 2026-12-30 by JustHari01 for Fabric 1.21.1. Adapted falling sand, entity tracking, world data and bucket interaction. Replaced CauldronLib with native cauldron behavior maps.

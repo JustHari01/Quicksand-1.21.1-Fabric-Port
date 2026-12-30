@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "id": "quicksand",
+  "version": "$version",
+  "name": "Quicksand (UNOFFICIAL)",
+  "description": "Adds Quicksand. That's it.",
+  "authors": [
+    "Shnupbups"
+  ],
+  "contact": {
+    "sources": "https://github.com/JustHari01/Quicksand-1.21.1-Fabric-Port",
+    "homepage": "https://modrinth.com/mod/quicksand"
+  },
+  "license": "LGPL-3.0-only",
+  "icon": "assets/quicksand/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.shnupbups.quicksand.Quicksand"
+    ],
+    "fabric-datagen": [
+      "com.shnupbups.quicksand.datagen.QuicksandDatagen"
+    ]
+  },
+  "mixins": [
+    "quicksand.mixins.json"
+  ],
+  "depends": {
+    "java": ">=21",
+    "fabric-api": "*",
+    "fabricloader": ">=0.16.14",
+    "minecraft": "1.21.1"
+  },
+  "contributors": [
+    "JustHari01"
+  ]
+}

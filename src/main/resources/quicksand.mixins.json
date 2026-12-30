@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.shnupbups.quicksand.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "EntityMixin",
+    "HuskEntityMixin",
+    "LivingEntityAccessor",
+    "LivingEntityMixin",
+    "ZombieEntityMixin"
+  ],
+  "client": [
+    "client.ZombieBaseEntityRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
